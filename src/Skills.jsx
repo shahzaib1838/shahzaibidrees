@@ -23,7 +23,7 @@ const skills = [
     icon: "https://cdn.shopify.com/s/files/1/0655/9501/5247/files/shopify_1.png?v=1791046605",
   },
   {
-    name: "SEO",
+    name: "SEO & Meta Ads",
     icon: "https://cdn.shopify.com/s/files/1/0655/9501/5247/files/searcheo.png?v=1791046697",
   },
 ];

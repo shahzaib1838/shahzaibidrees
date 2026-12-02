@@ -28,16 +28,18 @@ function Hero() {
         </h1>
 
         <h2>
-          Shopify • WordPress • Frontend • SEO Specialist
+          eCommerce Developer • Shopify • WordPress • SEO & Meta Ads
         </h2>
 
         <p>
-          I build modern, responsive and high-performing websites using
-          <strong> React, Shopify, WordPress, HTML, CSS and JavaScript.</strong>
-          I also help businesses grow through
-          <strong> Search Engine Optimization (SEO)</strong>, performance
-          optimization and user-focused web experiences.
-        </p>
+  Computer Science Graduate with hands-on experience as an
+  <strong>eCommerce Developer (Shopify, WordPress, WooCommerce)</strong>, alongside
+  <strong>SEO, Meta Ads, and eCommerce operations</strong>. Skilled in building
+  responsive websites, customizing themes, integrating plugins, and optimizing
+  store performance. Passionate about e-commerce and eager to contribute to
+  impactful projects within a collaborative team while continuously expanding my
+  expertise.
+</p>
 
         <div className="hero-buttons">
          
